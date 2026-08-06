@@ -2,9 +2,6 @@
 
 I'm a Computer Science graduate from American University with a concentration in Cybersecurity, currently working toward SOC and security analyst roles. I'm most interested in the detection side of security: log analysis, alert triage, and understanding why systems fail rather than just noting that they did.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Kyan's GitHub Stats" />
-</div>
 
 ## 🚀 About Me
 
@@ -12,7 +9,6 @@ I'm a Computer Science graduate from American University with a concentration in
 - 🛡️ CompTIA Security+ (SY0-701) certified
 - 🔬 Completed an independent study on SOC operations, covering alert triage workflow and analyst decision-making
 - 🧑‍🏫 Teaching Assistant for Network Security, and instructor for Linux CLI and CTF sessions at a cybersecurity bootcamp
-- 🇺🇸 U.S. Citizen, eligible for security clearance
 
 ## 🔨 What I've Built
 
@@ -22,12 +18,12 @@ I'm a Computer Science graduate from American University with a concentration in
 ## 🧰 Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,bash,linux,git,github,arduino" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,c,bash,linux,git" alt="Tech stack" />
 </div>
 
 ## 🌱 Currently Exploring
 
-- 🔍 Detection engineering and writing better queries against log data
+- 🔍 Intersection of AI and Cybersecurity
 - 🐍 Python for security automation and scripting
 - ⚡ Arduino and hardware projects on the side
 
